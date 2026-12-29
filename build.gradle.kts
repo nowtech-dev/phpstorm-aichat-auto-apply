@@ -45,7 +45,7 @@ intellijPlatform {
     version = project.version.toString()
     ideaVersion {
       sinceBuild = "262.10968"
-      untilBuild = "262.*"
+      untilBuild = "263.*"
     }
     vendor {
       name = "NOW Tech"
